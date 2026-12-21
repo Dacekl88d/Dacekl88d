@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<!-- DualPage Highlight -->
+<!-- DualPage & BrotherPrintShell Side-by-Side -->
 <a href="https://github.com/Dacekl88d/DualPage">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=DualPage&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&show_owner=false" />
@@ -42,14 +42,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=BrotherPrintShell&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&show_owner=false" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=BrotherPrintShell&bg_color=ffffff&border_color=d0d7de&title_color=0284c7&text_color=334155&icon_color=0284c7&show_owner=false" />
     <img alt="BrotherPrintShell" src="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=BrotherPrintShell&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&show_owner=false" />
-  </picture>
-</a>
-<br/>
-<a href="https://github.com/Dacekl88d/oomkt-brother-print-shell">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=oomkt-brother-print-shell&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&show_owner=false" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=oomkt-brother-print-shell&bg_color=ffffff&border_color=d0d7de&title_color=0284c7&text_color=334155&icon_color=0284c7&show_owner=false" />
-    <img alt="oomkt-brother-print-shell" src="https://github-readme-stats.vercel.app/api/pin/?username=Dacekl88d&repo=oomkt-brother-print-shell&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&show_owner=false" />
   </picture>
 </a>
 
